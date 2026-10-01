@@ -1,6 +1,6 @@
 Package: arulesCBA
 Version: 1.2.10
-Date: 2026-xx-xx
+Date: 2026-10-01
 Title: Classification Based on Association Rules
 Authors@R: c(
   person("Michael", "Hahsler", role=c("aut", "cre", "cph"),

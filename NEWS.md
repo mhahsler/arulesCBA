@@ -1,4 +1,4 @@
-# arulesCBA 1.2.10 (unreleased)
+# arulesCBA 1.2.10 (2026-10-01)
 
 * Modernized and added tests.
 * Corrected spelling and grammar.
