@@ -1,6 +1,6 @@
 # Changelog
 
-## arulesCBA 1.2.10 (unreleased)
+## arulesCBA 1.2.10 (2026-10-01)
 
 CRAN release: 2026-10-01
 
