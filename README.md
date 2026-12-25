@@ -40,9 +40,9 @@ classifiers based on the following algorithms:
 
 The package also provides infrastructure for associative classification
 (supervised discretization and mining class association rules (CARs))
-and implements various association rule-based classification
-strategies (first match, majority voting, weighted voting, etc.). Some
-algorithms are interfaced by the R package R/Weka ([Hornik et al.
+and implements various association rule-based classification strategies
+(first match, majority voting, weighted voting, etc.). Some algorithms
+are interfaced by the R package R/Weka ([Hornik et al.
 2009](#ref-Hornik.Buchta.ea:2009)) and the LUCS-KDD Software Library
 ([Coenen 2013](#ref-Coenen:2013)).
 
@@ -60,7 +60,7 @@ install.packages("arulesCBA")
 ```
 
 **Current development version:** Install from
-[r-universe.](https://mhahsler.r-universe.dev/arulesCBA)
+[r-universe](https://mhahsler.r-universe.dev/arulesCBA) with
 
 ``` r
 install.packages("arulesCBA",
