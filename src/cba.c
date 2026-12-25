@@ -240,6 +240,7 @@ Some documentation and variable nomenclature is deprecated. Sorry for the inconv
 #include <R.h>
 #include <Rdefines.h>
 #include <Rinternals.h>
+#include "arulesCBA.h"
 
 #define _ind(x,y,cols) (x) + (y) * (cols) /*Macro for R matrix access in linear c-array*/
 

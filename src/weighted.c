@@ -6,6 +6,7 @@ Author: Ian Johnson
 #include <R.h>
 #include <Rdefines.h>
 #include <Rinternals.h>
+#include "arulesCBA.h"
 
 
 void populateMatches(int* matches_for_rule, int* false_matches_for_rule, int* lhs_i, int* lhs_p, int* rhs_i, int* df_p, int* df_i, int rule_index, int num_rows){

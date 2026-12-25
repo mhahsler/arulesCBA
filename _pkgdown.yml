@@ -1,4 +1,4 @@
-url: http://michael.hahsler.net/arulesCBA/
+url: https://michael.hahsler.net/arulesCBA/
 template:
   bootstrap: 5
 
@@ -29,9 +29,6 @@ reference:
   desc: Predict class labels for new objects and evaluate classifiers.
   contents:
   - predict.CBA
-- title: Utilities
-  desc: Extract classes and responses, analyze rule coverage, and determine default classes.
-  contents:
   - has_concept("utilities")
 - title: Data Sets
   desc: Example classification data sets from the UCI Machine Learning Repository.

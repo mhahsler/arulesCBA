@@ -5,5 +5,5 @@
 #' @importFrom methods as is new
 #' @importFrom stats as.formula terms
 #'
-#' @useDynLib arulesCBA
+#' @useDynLib arulesCBA, .registration = TRUE
 "_PACKAGE"

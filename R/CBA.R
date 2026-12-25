@@ -386,7 +386,7 @@ pruneCBA_M2 <-
 
     a <-
       .Call(
-        "R_stage1",
+        R_stage1,
         length(transactions),
         strongRules,
         casesCovered,
@@ -396,20 +396,18 @@ pruneCBA_M2 <-
         falseMatches@i,
         falseMatches@p,
         length(falseMatches@i),
-        length(rules),
-        PACKAGE = "arulesCBA"
+        length(rules)
       )
 
     replace <- .Call(
-      "R_stage2",
+      R_stage2,
       a,
       casesCovered,
       matches@i,
       matches@p,
       length(matches@i),
       strongRules,
-      length(matches@p),
-      PACKAGE = "arulesCBA"
+      length(matches@p)
     )
 
     #initializing variables for stage 3
@@ -426,7 +424,7 @@ pruneCBA_M2 <-
 
     ### FIXME: there is a bug in stage 3! The totalErrors count is off!
     .Call(
-      "R_stage3",
+      R_stage3,
       strongRules,
       casesCovered,
       covered,
@@ -440,8 +438,7 @@ pruneCBA_M2 <-
       falseMatches@i,
       falseMatches@p,
       length(falseMatches@i),
-      length(class),
-      PACKAGE = "arulesCBA"
+      length(class)
     )
 
     quality(rules)$coveredTransactions <- casesCovered
