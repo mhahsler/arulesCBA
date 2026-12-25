@@ -60,7 +60,7 @@ install.packages("arulesCBA")
 ```
 
 **Current development version:** Install from
-[r-universe.](https://mhahsler.r-universe.dev/arulesCBA)
+[r-universe](https://mhahsler.r-universe.dev/arulesCBA) with
 
 ``` r
 
