@@ -37,7 +37,7 @@ CMAR(
   [arules::transactions](https://rdrr.io/pkg/arules/man/transactions-class.html)
   containing the training data. Data frames are automatically
   discretized and converted to transactions with
-  [`prepareTransactions()`](http://michael.hahsler.net/arulesCBA/reference/prepareTransactions.md).
+  [`prepareTransactions()`](https://michael.hahsler.net/arulesCBA/reference/prepareTransactions.md).
 
 - best_k:
 
@@ -48,7 +48,7 @@ CMAR(
 
   Discretization method used to discretize continuous variables if data
   is a data.frame (default: `"mdlp"`). See
-  [`discretizeDF.supervised()`](http://michael.hahsler.net/arulesCBA/reference/discretizeDF.supervised.md)
+  [`discretizeDF.supervised()`](https://michael.hahsler.net/arulesCBA/reference/discretizeDF.supervised.md)
   for more supervised discretization methods.
 
 - verbose:
@@ -63,7 +63,7 @@ CMAR(
 ## Value
 
 Returns an object of class
-[CBA](http://michael.hahsler.net/arulesCBA/reference/CBA.md)
+[CBA](https://michael.hahsler.net/arulesCBA/reference/CBA.md)
 representing the trained classifier.
 
 ## Details
@@ -80,7 +80,7 @@ example: `options(java.parameters = "-Xmx1024m")`
 CPAR, PRM and FOIL2. It is fixed at 0.7 (the value used by Yin and Han,
 2001). FOIL2 is an alternative Java implementation to the native
 implementation of FOIL already provided in the arulesCBA.
-[FOIL](http://michael.hahsler.net/arulesCBA/reference/FOIL.md) exposes
+[FOIL](https://michael.hahsler.net/arulesCBA/reference/FOIL.md) exposes
 min. gain.
 
 ## References
@@ -98,12 +98,12 @@ Liverpool, 2013.
 ## See also
 
 Other classifiers:
-[`CBA()`](http://michael.hahsler.net/arulesCBA/reference/CBA.md),
-[`CBA_ruleset()`](http://michael.hahsler.net/arulesCBA/reference/CBA_ruleset.md),
-[`FOIL()`](http://michael.hahsler.net/arulesCBA/reference/FOIL.md),
-[`RCAR()`](http://michael.hahsler.net/arulesCBA/reference/RCAR.md),
-[`RWeka_CBA`](http://michael.hahsler.net/arulesCBA/reference/RWeka_CBA.md),
-[`predict.CBA()`](http://michael.hahsler.net/arulesCBA/reference/predict.CBA.md)
+[`CBA()`](https://michael.hahsler.net/arulesCBA/reference/CBA.md),
+[`CBA_ruleset()`](https://michael.hahsler.net/arulesCBA/reference/CBA_ruleset.md),
+[`FOIL()`](https://michael.hahsler.net/arulesCBA/reference/FOIL.md),
+[`RCAR()`](https://michael.hahsler.net/arulesCBA/reference/RCAR.md),
+[`RWeka_CBA`](https://michael.hahsler.net/arulesCBA/reference/RWeka_CBA.md),
+[`predict.CBA()`](https://michael.hahsler.net/arulesCBA/reference/predict.CBA.md)
 
 ## Examples
 
@@ -116,16 +116,16 @@ data("iris")
 # build a classifier, inspect rules and make predictions
 cl <- CMAR(Species ~ ., iris, support = .2, confidence = .8, verbose = TRUE)
 #> LUCS-KDD: CMAR 
-#> Call: java  -cp /home/runner/work/_temp/Library/arulesCBA/LUCS_KDD/CMAR.jar runCMAR -N3 -F/tmp/Rtmprbh1JL/file1c9f735de77c.num -S20 -C80 
+#> Call: java  -cp /home/runner/work/_temp/Library/arulesCBA/LUCS_KDD/CMAR.jar runCMAR -N3 -F/tmp/RtmpEbQS8I/file1c9c37634f26.num -S20 -C80 
 #> 
 #>  [1] "SETTINGS"                                                                      
 #>  [2] "--------"                                                                      
-#>  [3] "Training file name            = /tmp/Rtmprbh1JL/file1c9f735de77c.num"          
+#>  [3] "Training file name            = /tmp/RtmpEbQS8I/file1c9c37634f26.num"          
 #>  [4] "Support (default 20%)         = 20.0"                                          
 #>  [5] "Confidence (default 80%)      = 80.0"                                          
 #>  [6] "Number of classes             = 3"                                             
 #>  [7] ""                                                                              
-#>  [8] "Reading input file: /tmp/Rtmprbh1JL/file1c9f735de77c.num"                      
+#>  [8] "Reading input file: /tmp/RtmpEbQS8I/file1c9c37634f26.num"                      
 #>  [9] "Number of records = 150"                                                       
 #> [10] "Number of columns = 15"                                                        
 #> [11] "Min support       = 30.0 (records)"                                            

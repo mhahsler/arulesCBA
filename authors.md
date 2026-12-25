@@ -15,14 +15,14 @@ Source:
 [`inst/CITATION`](https://github.com/mhahsler/arulesCBA/blob/master/inst/CITATION)
 
 Hahsler M, Johnson I (2026). *arulesCBA: Classification Based on
-Association Rules*. R package version 1.2.10,
+Association Rules*. R package version 1.2.11,
 <https://github.com/mhahsler/arulesCBA>.
 
     @Manual{,
       title = {arulesCBA: Classification Based on Association Rules},
       author = {Michael Hahsler and Ian Johnson},
       year = {2026},
-      note = {R package version 1.2.10},
+      note = {R package version 1.2.11},
       url = {https://github.com/mhahsler/arulesCBA},
     }
 

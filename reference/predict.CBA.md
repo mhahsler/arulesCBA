@@ -16,7 +16,7 @@ accuracy(pred, true)
 - object:
 
   An object of class
-  [CBA](http://michael.hahsler.net/arulesCBA/reference/CBA.md).
+  [CBA](https://michael.hahsler.net/arulesCBA/reference/CBA.md).
 
 - newdata:
 
@@ -36,7 +36,7 @@ accuracy(pred, true)
 
   two factors with the same level representing the predictions and the
   ground truth (e.g., obtained with
-  [`response()`](http://michael.hahsler.net/arulesCBA/reference/CBA_helpers.md)).
+  [`response()`](https://michael.hahsler.net/arulesCBA/reference/CBA_helpers.md)).
 
 ## Value
 
@@ -45,12 +45,12 @@ A factor vector with the classification result.
 ## See also
 
 Other classifiers:
-[`CBA()`](http://michael.hahsler.net/arulesCBA/reference/CBA.md),
-[`CBA_ruleset()`](http://michael.hahsler.net/arulesCBA/reference/CBA_ruleset.md),
-[`FOIL()`](http://michael.hahsler.net/arulesCBA/reference/FOIL.md),
-[`LUCS_KDD_CBA`](http://michael.hahsler.net/arulesCBA/reference/LUCS_KDD_CBA.md),
-[`RCAR()`](http://michael.hahsler.net/arulesCBA/reference/RCAR.md),
-[`RWeka_CBA`](http://michael.hahsler.net/arulesCBA/reference/RWeka_CBA.md)
+[`CBA()`](https://michael.hahsler.net/arulesCBA/reference/CBA.md),
+[`CBA_ruleset()`](https://michael.hahsler.net/arulesCBA/reference/CBA_ruleset.md),
+[`FOIL()`](https://michael.hahsler.net/arulesCBA/reference/FOIL.md),
+[`LUCS_KDD_CBA`](https://michael.hahsler.net/arulesCBA/reference/LUCS_KDD_CBA.md),
+[`RCAR()`](https://michael.hahsler.net/arulesCBA/reference/RCAR.md),
+[`RWeka_CBA`](https://michael.hahsler.net/arulesCBA/reference/RWeka_CBA.md)
 
 ## Author
 

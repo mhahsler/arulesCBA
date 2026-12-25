@@ -31,7 +31,7 @@ CBA_ruleset(
 - rules:
 
   A set of class association rules mined with
-  [`mineCARs()`](http://michael.hahsler.net/arulesCBA/reference/mineCARs.md)
+  [`mineCARs()`](https://michael.hahsler.net/arulesCBA/reference/mineCARs.md)
   or [`arules::apriori()`](https://rdrr.io/pkg/arules/man/apriori.html)
   (from arules).
 
@@ -61,7 +61,7 @@ CBA_ruleset(
 - discretization:
 
   A list with discretization information used by
-  [`predict()`](http://michael.hahsler.net/arulesCBA/reference/predict.CBA.md)
+  [`predict()`](https://michael.hahsler.net/arulesCBA/reference/predict.CBA.md)
   to discretize data supplied as a `data.frame`.
 
 - description:
@@ -124,15 +124,15 @@ predictive.
 
 ## See also
 
-[`mineCARs()`](http://michael.hahsler.net/arulesCBA/reference/mineCARs.md)
+[`mineCARs()`](https://michael.hahsler.net/arulesCBA/reference/mineCARs.md)
 
 Other classifiers:
-[`CBA()`](http://michael.hahsler.net/arulesCBA/reference/CBA.md),
-[`FOIL()`](http://michael.hahsler.net/arulesCBA/reference/FOIL.md),
-[`LUCS_KDD_CBA`](http://michael.hahsler.net/arulesCBA/reference/LUCS_KDD_CBA.md),
-[`RCAR()`](http://michael.hahsler.net/arulesCBA/reference/RCAR.md),
-[`RWeka_CBA`](http://michael.hahsler.net/arulesCBA/reference/RWeka_CBA.md),
-[`predict.CBA()`](http://michael.hahsler.net/arulesCBA/reference/predict.CBA.md)
+[`CBA()`](https://michael.hahsler.net/arulesCBA/reference/CBA.md),
+[`FOIL()`](https://michael.hahsler.net/arulesCBA/reference/FOIL.md),
+[`LUCS_KDD_CBA`](https://michael.hahsler.net/arulesCBA/reference/LUCS_KDD_CBA.md),
+[`RCAR()`](https://michael.hahsler.net/arulesCBA/reference/RCAR.md),
+[`RWeka_CBA`](https://michael.hahsler.net/arulesCBA/reference/RWeka_CBA.md),
+[`predict.CBA()`](https://michael.hahsler.net/arulesCBA/reference/predict.CBA.md)
 
 ## Author
 

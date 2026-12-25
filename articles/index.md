@@ -3,4 +3,4 @@
 ### All vignettes
 
 - [Getting started with
-  arulesCBA](http://michael.hahsler.net/arulesCBA/articles/arulesCBA.md):
+  arulesCBA](https://michael.hahsler.net/arulesCBA/articles/arulesCBA.md):

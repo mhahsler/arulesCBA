@@ -37,7 +37,7 @@ RCAR(
   [arules::transactions](https://rdrr.io/pkg/arules/man/transactions-class.html)
   containing the training data. Data frames are automatically
   discretized and converted to transactions with
-  [`prepareTransactions()`](http://michael.hahsler.net/arulesCBA/reference/prepareTransactions.md).
+  [`prepareTransactions()`](https://michael.hahsler.net/arulesCBA/reference/prepareTransactions.md).
 
 - lambda:
 
@@ -67,13 +67,13 @@ RCAR(
 - balanceSupport:
 
   balanceSupport parameter passed to
-  [`mineCARs()`](http://michael.hahsler.net/arulesCBA/reference/mineCARs.md).
+  [`mineCARs()`](https://michael.hahsler.net/arulesCBA/reference/mineCARs.md).
 
 - disc.method:
 
   Discretization method for factorizing numeric input (default:
   `"mdlp"`). See
-  [`discretizeDF.supervised()`](http://michael.hahsler.net/arulesCBA/reference/discretizeDF.supervised.md)
+  [`discretizeDF.supervised()`](https://michael.hahsler.net/arulesCBA/reference/discretizeDF.supervised.md)
   for more supervised discretization methods.
 
 - verbose:
@@ -90,7 +90,7 @@ RCAR(
 ## Value
 
 Returns an object of class
-[CBA](http://michael.hahsler.net/arulesCBA/reference/CBA.md)
+[CBA](https://michael.hahsler.net/arulesCBA/reference/CBA.md)
 representing the trained classifier with the additional field `model`
 containing a list with the following elements:
 
@@ -123,7 +123,7 @@ complement (typically called `<item label>=TRUE` and
 `<item label>=FALSE`). For a multiclass classification problem, we use
 one item for each possible class label (format `<class item>=<label>`).
 See
-[`prepareTransactions()`](http://michael.hahsler.net/arulesCBA/reference/prepareTransactions.md)
+[`prepareTransactions()`](https://michael.hahsler.net/arulesCBA/reference/prepareTransactions.md)
 for details.
 
 RCAR+ first mines CARs to find itemsets (LHS of the CARs) that are
@@ -165,12 +165,12 @@ data space. *Information Sciences,* Volume 483, May 2019. Pages 313-331.
 ## See also
 
 Other classifiers:
-[`CBA()`](http://michael.hahsler.net/arulesCBA/reference/CBA.md),
-[`CBA_ruleset()`](http://michael.hahsler.net/arulesCBA/reference/CBA_ruleset.md),
-[`FOIL()`](http://michael.hahsler.net/arulesCBA/reference/FOIL.md),
-[`LUCS_KDD_CBA`](http://michael.hahsler.net/arulesCBA/reference/LUCS_KDD_CBA.md),
-[`RWeka_CBA`](http://michael.hahsler.net/arulesCBA/reference/RWeka_CBA.md),
-[`predict.CBA()`](http://michael.hahsler.net/arulesCBA/reference/predict.CBA.md)
+[`CBA()`](https://michael.hahsler.net/arulesCBA/reference/CBA.md),
+[`CBA_ruleset()`](https://michael.hahsler.net/arulesCBA/reference/CBA_ruleset.md),
+[`FOIL()`](https://michael.hahsler.net/arulesCBA/reference/FOIL.md),
+[`LUCS_KDD_CBA`](https://michael.hahsler.net/arulesCBA/reference/LUCS_KDD_CBA.md),
+[`RWeka_CBA`](https://michael.hahsler.net/arulesCBA/reference/RWeka_CBA.md),
+[`predict.CBA()`](https://michael.hahsler.net/arulesCBA/reference/predict.CBA.md)
 
 ## Author
 
@@ -185,7 +185,7 @@ classifier <- RCAR(Species ~ ., iris)
 classifier
 #> CBA Classifier Object
 #> Formula: Species ~ .
-#> Number of rules: 8
+#> Number of rules: 9
 #> Default Class: virginica
 #> Classification method: logit  
 #> Description: RCAR+ based on RCAR (Azmi et al., 2019)
@@ -201,11 +201,12 @@ inspect(sort(classifier$rules, by = "weight"))
 #> [5] {Petal.Width=[1.75, Inf]}   => {Species=virginica}  0.3000000  0.9782609 0.3066667 2.934783    45 5.208857e-01  0.000000e+00         0.0000000     5.208857e-01
 #> [6] {Sepal.Length=[6.15, Inf],                                                                                                                                     
 #>      Petal.Width=[1.75, Inf]}   => {Species=virginica}  0.2466667  1.0000000 0.2466667 3.000000    37 3.234963e-01  0.000000e+00         0.0000000     3.234963e-01
-#> [7] {Petal.Length=[-Inf,2.45),                                                                                                                                     
-#>      Petal.Width=[-Inf,0.8)}    => {Species=setosa}     0.3333333  1.0000000 0.3333333 3.000000    50 4.581908e-14  4.581908e-14         0.0000000     0.000000e+00
-#> [8] {Sepal.Length=[6.15, Inf],                                                                                                                                     
+#> [7] {Sepal.Length=[6.15, Inf],                                                                                                                                     
 #>      Petal.Length=[4.75, Inf],                                                                                                                                     
-#>      Petal.Width=[1.75, Inf]}   => {Species=virginica}  0.2466667  1.0000000 0.2466667 3.000000    37 1.701833e-14  0.000000e+00         0.0000000     1.701833e-14
+#>      Petal.Width=[1.75, Inf]}   => {Species=virginica}  0.2466667  1.0000000 0.2466667 3.000000    37 2.113856e-14  0.000000e+00         0.0000000     2.113856e-14
+#> [8] {Petal.Length=[-Inf,2.45),                                                                                                                                     
+#>      Petal.Width=[-Inf,0.8)}    => {Species=setosa}     0.3333333  1.0000000 0.3333333 3.000000    50 1.445748e-14  1.445748e-14         0.0000000     0.000000e+00
+#> [9] {Petal.Width=[-Inf,0.8)}    => {Species=setosa}     0.3333333  1.0000000 0.3333333 3.000000    50 1.423505e-14  1.423505e-14         0.0000000     0.000000e+00
 
 # make predictions for the first few instances of iris
 predict(classifier, head(iris))

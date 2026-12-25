@@ -30,7 +30,7 @@ FOIL(
   [arules::transactions](https://rdrr.io/pkg/arules/man/transactions-class.html)
   containing the training data. Data frames are automatically
   discretized and converted to transactions with
-  [`prepareTransactions()`](http://michael.hahsler.net/arulesCBA/reference/prepareTransactions.md).
+  [`prepareTransactions()`](https://michael.hahsler.net/arulesCBA/reference/prepareTransactions.md).
 
 - max_len:
 
@@ -49,13 +49,13 @@ FOIL(
 
   Discretization method used to discretize continuous variables if data
   is a data.frame (default: `"mdlp"`). See
-  [`discretizeDF.supervised()`](http://michael.hahsler.net/arulesCBA/reference/discretizeDF.supervised.md)
+  [`discretizeDF.supervised()`](https://michael.hahsler.net/arulesCBA/reference/discretizeDF.supervised.md)
   for more supervised discretization methods.
 
 ## Value
 
 Returns an object of class
-[CBA](http://michael.hahsler.net/arulesCBA/reference/CBA.md)
+[CBA](https://michael.hahsler.net/arulesCBA/reference/CBA.md)
 representing the trained classifier.
 
 ## Details
@@ -90,12 +90,12 @@ Association Rules, SDM, 2003.
 ## See also
 
 Other classifiers:
-[`CBA()`](http://michael.hahsler.net/arulesCBA/reference/CBA.md),
-[`CBA_ruleset()`](http://michael.hahsler.net/arulesCBA/reference/CBA_ruleset.md),
-[`LUCS_KDD_CBA`](http://michael.hahsler.net/arulesCBA/reference/LUCS_KDD_CBA.md),
-[`RCAR()`](http://michael.hahsler.net/arulesCBA/reference/RCAR.md),
-[`RWeka_CBA`](http://michael.hahsler.net/arulesCBA/reference/RWeka_CBA.md),
-[`predict.CBA()`](http://michael.hahsler.net/arulesCBA/reference/predict.CBA.md)
+[`CBA()`](https://michael.hahsler.net/arulesCBA/reference/CBA.md),
+[`CBA_ruleset()`](https://michael.hahsler.net/arulesCBA/reference/CBA_ruleset.md),
+[`LUCS_KDD_CBA`](https://michael.hahsler.net/arulesCBA/reference/LUCS_KDD_CBA.md),
+[`RCAR()`](https://michael.hahsler.net/arulesCBA/reference/RCAR.md),
+[`RWeka_CBA`](https://michael.hahsler.net/arulesCBA/reference/RWeka_CBA.md),
+[`predict.CBA()`](https://michael.hahsler.net/arulesCBA/reference/predict.CBA.md)
 
 ## Author
 

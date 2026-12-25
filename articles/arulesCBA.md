@@ -53,10 +53,10 @@ table(iris_test$Species)
 #>         18         18         14
 ```
 
-[`CBA()`](http://michael.hahsler.net/arulesCBA/reference/CBA.md) accepts
-the same formula-and-data interface as many R modeling functions.
-Numeric predictors are discretized automatically because association
-rules operate on items rather than continuous values.
+[`CBA()`](https://michael.hahsler.net/arulesCBA/reference/CBA.md)
+accepts the same formula-and-data interface as many R modeling
+functions. Numeric predictors are discretized automatically because
+association rules operate on items rather than continuous values.
 
 ``` r
 
@@ -123,7 +123,7 @@ summary(quality(classifier$rules)[, c("support", "confidence", "lift")])
 ## Predict and evaluate
 
 Pass the original, undiscretized data frame to
-[`predict()`](http://michael.hahsler.net/arulesCBA/reference/predict.CBA.md).
+[`predict()`](https://michael.hahsler.net/arulesCBA/reference/predict.CBA.md).
 The classifier stores the cut points learned from the training data and
 applies the same cut points to new observations.
 
@@ -136,7 +136,7 @@ head(prediction)
 ```
 
 A confusion matrix shows which classes were confused.
-[`accuracy()`](http://michael.hahsler.net/arulesCBA/reference/predict.CBA.md)
+[`accuracy()`](https://michael.hahsler.net/arulesCBA/reference/predict.CBA.md)
 calculates the overall fraction classified correctly.
 
 ``` r
@@ -160,7 +160,7 @@ the training data.
 The most commonly adjusted mining parameters are minimum support,
 minimum confidence, and maximum rule length. They can be supplied
 directly to
-[`CBA()`](http://michael.hahsler.net/arulesCBA/reference/CBA.md):
+[`CBA()`](https://michael.hahsler.net/arulesCBA/reference/CBA.md):
 
 ``` r
 
@@ -213,11 +213,11 @@ classifier_balanced <- CBA(
 
 ## Prepare and mine rules separately
 
-[`CBA()`](http://michael.hahsler.net/arulesCBA/reference/CBA.md) handles
-data preparation, rule mining, and pruning in one call. The individual
-steps are also available when more control is needed.
+[`CBA()`](https://michael.hahsler.net/arulesCBA/reference/CBA.md)
+handles data preparation, rule mining, and pruning in one call. The
+individual steps are also available when more control is needed.
 
-[`prepareTransactions()`](http://michael.hahsler.net/arulesCBA/reference/prepareTransactions.md)
+[`prepareTransactions()`](https://michael.hahsler.net/arulesCBA/reference/prepareTransactions.md)
 discretizes numeric predictors and converts every row to a transaction.
 Class values become items that can appear on the right-hand side of a
 CAR.
@@ -248,7 +248,7 @@ inspect(head(iris_transactions, 3))
 #>      Species=virginica}                   101
 ```
 
-[`mineCARs()`](http://michael.hahsler.net/arulesCBA/reference/mineCARs.md)
+[`mineCARs()`](https://michael.hahsler.net/arulesCBA/reference/mineCARs.md)
 restricts the right-hand side of every mined rule to a value of the
 response variable.
 
@@ -281,21 +281,21 @@ inspect(head(cars, 5))
 
 These lower-level functions are useful for studying the candidate rules
 or for constructing a custom classifier with
-[`CBA_ruleset()`](http://michael.hahsler.net/arulesCBA/reference/CBA_ruleset.md).
+[`CBA_ruleset()`](https://michael.hahsler.net/arulesCBA/reference/CBA_ruleset.md).
 For a first analysis, the higher-level
-[`CBA()`](http://michael.hahsler.net/arulesCBA/reference/CBA.md)
+[`CBA()`](https://michael.hahsler.net/arulesCBA/reference/CBA.md)
 interface is usually sufficient.
 
 ## Other classifiers
 
 The package includes several other associative classification
 algorithms, including
-[`FOIL()`](http://michael.hahsler.net/arulesCBA/reference/FOIL.md),
-[`RCAR()`](http://michael.hahsler.net/arulesCBA/reference/RCAR.md),
-[`CMAR()`](http://michael.hahsler.net/arulesCBA/reference/LUCS_KDD_CBA.md),
-[`CPAR()`](http://michael.hahsler.net/arulesCBA/reference/LUCS_KDD_CBA.md),
+[`FOIL()`](https://michael.hahsler.net/arulesCBA/reference/FOIL.md),
+[`RCAR()`](https://michael.hahsler.net/arulesCBA/reference/RCAR.md),
+[`CMAR()`](https://michael.hahsler.net/arulesCBA/reference/LUCS_KDD_CBA.md),
+[`CPAR()`](https://michael.hahsler.net/arulesCBA/reference/LUCS_KDD_CBA.md),
 and
-[`PRM()`](http://michael.hahsler.net/arulesCBA/reference/LUCS_KDD_CBA.md).
+[`PRM()`](https://michael.hahsler.net/arulesCBA/reference/LUCS_KDD_CBA.md).
 It also provides wrappers for rule learners from `RWeka`. Some of these
 methods require Java and additional suggested packages; see their help
 pages for requirements and algorithm-specific options.

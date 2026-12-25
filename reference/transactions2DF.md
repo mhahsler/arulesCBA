@@ -28,9 +28,9 @@ Returns a data.frame.
 ## See also
 
 Other preparation:
-[`discretizeDF.supervised()`](http://michael.hahsler.net/arulesCBA/reference/discretizeDF.supervised.md),
-[`mineCARs()`](http://michael.hahsler.net/arulesCBA/reference/mineCARs.md),
-[`prepareTransactions()`](http://michael.hahsler.net/arulesCBA/reference/prepareTransactions.md)
+[`discretizeDF.supervised()`](https://michael.hahsler.net/arulesCBA/reference/discretizeDF.supervised.md),
+[`mineCARs()`](https://michael.hahsler.net/arulesCBA/reference/mineCARs.md),
+[`prepareTransactions()`](https://michael.hahsler.net/arulesCBA/reference/prepareTransactions.md)
 
 ## Author
 

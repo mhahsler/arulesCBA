@@ -35,7 +35,7 @@ pruneCBA_M2(formula, rules, transactions, verbose = FALSE)
   [arules::transactions](https://rdrr.io/pkg/arules/man/transactions-class.html)
   containing the training data, or a data.frame that is automatically
   discretized and converted to transactions with
-  [`prepareTransactions()`](http://michael.hahsler.net/arulesCBA/reference/prepareTransactions.md).
+  [`prepareTransactions()`](https://michael.hahsler.net/arulesCBA/reference/prepareTransactions.md).
 
 - pruning:
 
@@ -48,14 +48,14 @@ pruneCBA_M2(formula, rules, transactions, verbose = FALSE)
 - balanceSupport:
 
   balanceSupport parameter passed to
-  [`mineCARs()`](http://michael.hahsler.net/arulesCBA/reference/mineCARs.md)
+  [`mineCARs()`](https://michael.hahsler.net/arulesCBA/reference/mineCARs.md)
   function.
 
 - disc.method:
 
   Discretization method used to discretize continuous variables if data
   is a data.frame (default: `"mdlp"`). See
-  [`discretizeDF.supervised()`](http://michael.hahsler.net/arulesCBA/reference/discretizeDF.supervised.md)
+  [`discretizeDF.supervised()`](https://michael.hahsler.net/arulesCBA/reference/discretizeDF.supervised.md)
   for more supervised discretization methods.
 
 - verbose:
@@ -98,12 +98,12 @@ York, 27-31 August. AAAI. pp. 80-86.
 ## See also
 
 Other classifiers:
-[`CBA_ruleset()`](http://michael.hahsler.net/arulesCBA/reference/CBA_ruleset.md),
-[`FOIL()`](http://michael.hahsler.net/arulesCBA/reference/FOIL.md),
-[`LUCS_KDD_CBA`](http://michael.hahsler.net/arulesCBA/reference/LUCS_KDD_CBA.md),
-[`RCAR()`](http://michael.hahsler.net/arulesCBA/reference/RCAR.md),
-[`RWeka_CBA`](http://michael.hahsler.net/arulesCBA/reference/RWeka_CBA.md),
-[`predict.CBA()`](http://michael.hahsler.net/arulesCBA/reference/predict.CBA.md)
+[`CBA_ruleset()`](https://michael.hahsler.net/arulesCBA/reference/CBA_ruleset.md),
+[`FOIL()`](https://michael.hahsler.net/arulesCBA/reference/FOIL.md),
+[`LUCS_KDD_CBA`](https://michael.hahsler.net/arulesCBA/reference/LUCS_KDD_CBA.md),
+[`RCAR()`](https://michael.hahsler.net/arulesCBA/reference/RCAR.md),
+[`RWeka_CBA`](https://michael.hahsler.net/arulesCBA/reference/RWeka_CBA.md),
+[`predict.CBA()`](https://michael.hahsler.net/arulesCBA/reference/predict.CBA.md)
 
 ## Author
 

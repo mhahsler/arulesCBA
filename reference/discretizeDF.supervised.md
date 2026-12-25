@@ -70,9 +70,9 @@ discretization:
 [discretization::modChi2](https://rdrr.io/pkg/discretization/man/modChi2.html).
 
 Other preparation:
-[`mineCARs()`](http://michael.hahsler.net/arulesCBA/reference/mineCARs.md),
-[`prepareTransactions()`](http://michael.hahsler.net/arulesCBA/reference/prepareTransactions.md),
-[`transactions2DF()`](http://michael.hahsler.net/arulesCBA/reference/transactions2DF.md)
+[`mineCARs()`](https://michael.hahsler.net/arulesCBA/reference/mineCARs.md),
+[`prepareTransactions()`](https://michael.hahsler.net/arulesCBA/reference/prepareTransactions.md),
+[`transactions2DF()`](https://michael.hahsler.net/arulesCBA/reference/transactions2DF.md)
 
 ## Author
 

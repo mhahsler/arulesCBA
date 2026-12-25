@@ -29,7 +29,7 @@ prepareTransactions(
 
   Discretization method used to discretize continuous variables if data
   is a data.frame (default: `"mdlp"`). See
-  [`discretizeDF.supervised()`](http://michael.hahsler.net/arulesCBA/reference/discretizeDF.supervised.md)
+  [`discretizeDF.supervised()`](https://michael.hahsler.net/arulesCBA/reference/discretizeDF.supervised.md)
   for more supervised discretization methods.
 
 - logical2factor:
@@ -72,12 +72,12 @@ object.
 ## See also
 
 [arules::transactions](https://rdrr.io/pkg/arules/man/transactions-class.html),
-[`transactions2DF()`](http://michael.hahsler.net/arulesCBA/reference/transactions2DF.md).
+[`transactions2DF()`](https://michael.hahsler.net/arulesCBA/reference/transactions2DF.md).
 
 Other preparation:
-[`discretizeDF.supervised()`](http://michael.hahsler.net/arulesCBA/reference/discretizeDF.supervised.md),
-[`mineCARs()`](http://michael.hahsler.net/arulesCBA/reference/mineCARs.md),
-[`transactions2DF()`](http://michael.hahsler.net/arulesCBA/reference/transactions2DF.md)
+[`discretizeDF.supervised()`](https://michael.hahsler.net/arulesCBA/reference/discretizeDF.supervised.md),
+[`mineCARs()`](https://michael.hahsler.net/arulesCBA/reference/mineCARs.md),
+[`transactions2DF()`](https://michael.hahsler.net/arulesCBA/reference/transactions2DF.md)
 
 ## Author
 

@@ -106,9 +106,9 @@ Computer Science*, vol 1910. Springer, Berlin, Heidelberg.
 ## See also
 
 Other preparation:
-[`discretizeDF.supervised()`](http://michael.hahsler.net/arulesCBA/reference/discretizeDF.supervised.md),
-[`prepareTransactions()`](http://michael.hahsler.net/arulesCBA/reference/prepareTransactions.md),
-[`transactions2DF()`](http://michael.hahsler.net/arulesCBA/reference/transactions2DF.md)
+[`discretizeDF.supervised()`](https://michael.hahsler.net/arulesCBA/reference/discretizeDF.supervised.md),
+[`prepareTransactions()`](https://michael.hahsler.net/arulesCBA/reference/prepareTransactions.md),
+[`transactions2DF()`](https://michael.hahsler.net/arulesCBA/reference/transactions2DF.md)
 
 ## Author
 

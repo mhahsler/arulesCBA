@@ -1,5 +1,9 @@
 # Changelog
 
+## arulesCBA 1.2.11 (2026-12-25)
+
+- Added force symbols to R_init in src.
+
 ## arulesCBA 1.2.10 (2026-10-01)
 
 CRAN release: 2026-10-01
